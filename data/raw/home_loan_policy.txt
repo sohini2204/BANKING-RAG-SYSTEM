@@ -1,0 +1,71 @@
+================================================================================
+HDFC BANK HOME LOAN POLICY - Effective April 1, 2024
+================================================================================
+
+SECTION 1: INTEREST RATES FOR HOME LOANS
+--------------------------------------------------------------------------------
+1.1 Salaried Individuals:
+    - Loan amount up to ₹30 lakhs: 8.50% per annum
+    - Loan amount ₹30-75 lakhs: 9.00% per annum
+    - Loan amount above ₹75 lakhs: 9.50% to 10.50% per annum
+
+1.2 Self-Employed Professionals:
+    - Loan amount up to ₹30 lakhs: 9.00% per annum
+    - Loan amount ₹30-75 lakhs: 9.50% per annum
+    - Loan amount above ₹75 lakhs: 10.00% to 11.00% per annum
+
+1.3 NRI Customers:
+    - Standard rates plus 0.50% additional
+    - Range: 9.50% to 11.50% per annum
+
+SECTION 2: ELIGIBILITY CRITERIA
+--------------------------------------------------------------------------------
+2.1 Age Requirements:
+    - Minimum age at application: 21 years
+    - Maximum age at loan maturity (salaried): 60 years
+    - Maximum age at loan maturity (self-employed): 65 years
+
+2.2 Income Requirements:
+    - Salaried: Minimum annual income ₹3,00,000
+    - Self-employed: Minimum annual income ₹4,00,000
+    - Income proof required for last 2 years
+
+2.3 Employment/Business Stability:
+    - Salaried: Minimum 2 years continuous employment
+    - Self-employed: Minimum 3 years business continuity
+    - Current employer: Minimum 1 year
+
+2.4 Credit Score:
+    - Minimum CIBIL score: 750
+    - No default history in last 3 years
+
+SECTION 3: LOAN AMOUNT AND PROPERTY VALUATION
+--------------------------------------------------------------------------------
+3.1 Maximum Loan Amount:
+    - Standard: ₹5 crores
+    - Prime customers: ₹7.5 crores (with special approval)
+
+3.2 Loan to Value (LTV) Ratio:
+    - Property value up to ₹30 lakhs: 80% of property value
+    - Property value ₹30-75 lakhs: 75% of property value
+    - Property value above ₹75 lakhs: 70% of property value
+
+3.3 Additional Loan Components:
+    - Stamp duty and registration: Up to 5% of property value
+    - GST: Applicable as per government rates
+
+SECTION 4: TENURE AND REPAYMENT
+--------------------------------------------------------------------------------
+4.1 Loan Tenure:
+    - Minimum: 5 years
+    - Maximum: 30 years
+    - Maximum age at maturity: 60/65 years as per category
+
+4.2 EMI Calculation:
+    - EMI = [P x R x (1+R)^N] / [(1+R)^N-1]
+    - Processing fee: 0.50% to 1.00% of loan amount
+    - Prepayment charges: Nil for floating rate loans
+
+================================================================================
+Last Updated: April 1, 2024 | For internal use only
+================================================================================
